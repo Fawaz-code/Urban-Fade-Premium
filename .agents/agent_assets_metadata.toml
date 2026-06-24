@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "IrERR7bBqjKiQ4EZEYFRj"
+uri = "file://artifacts/urban-fade/public/images/hero-bg.png"
+type = "image"
+title = "Luxury barbershop interior background"
+
+[[generated]]
+id = "QqW3jjCz8an5WtNGAerOW"
+uri = "file://artifacts/urban-fade/public/images/about.png"
+type = "image"
+title = "Barber trimming beard with precision"
+
+[[generated]]
+id = "eretD32Zd0ehXDzx5FfPH"
+uri = "file://artifacts/urban-fade/public/images/team-1.png"
+type = "image"
+title = "Master Barber James Carter"
+
+[[generated]]
+id = "6IB3xMgF3dy-W7PsGQ51S"
+uri = "file://artifacts/urban-fade/public/images/team-2.png"
+type = "image"
+title = "Fade Specialist Michael Brooks"
+
+[[generated]]
+id = "DhVXLuvjQbgVmG5ZzPlxp"
+uri = "file://artifacts/urban-fade/public/images/team-3.png"
+type = "image"
+title = "Beard Expert Daniel Smith"
+
+[[generated]]
+id = "cpqwvfQK-ZBKFg9_OcUhZ"
+uri = "file://artifacts/urban-fade/public/images/team-4.png"
+type = "image"
+title = "Senior Stylist Ethan Walker"
+
+[[generated]]
+id = "DfPcXFMQP5fqWUAS7rz0B"
+uri = "file://artifacts/urban-fade/public/images/gallery-1.png"
+type = "image"
+title = "Luxury skin fade haircut"
+
+[[generated]]
+id = "2YTYCRAZANpUoyzbcWHE5"
+uri = "file://artifacts/urban-fade/public/images/gallery-2.png"
+type = "image"
+title = "Hot towel shave service"
+
+[[generated]]
+id = "mGoSuFaXE7zW02oYao1Uq"
+uri = "file://artifacts/urban-fade/public/images/gallery-3.png"
+type = "image"
+title = "Beard sculpting perfection"
+
+[[generated]]
+id = "DA8Uwy2UeQTjwy-20A10f"
+uri = "file://artifacts/urban-fade/public/images/gallery-4.png"
+type = "image"
+title = "Vintage leather barber chair"

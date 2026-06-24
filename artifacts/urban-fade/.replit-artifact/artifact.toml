@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Urban Fade Barbershop"
+version = "1.0.0"
+id = "artifacts/urban-fade"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24362
+
+[services.development]
+run = "pnpm --filter @workspace/urban-fade run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/urban-fade", "run", "build" ]
+publicDir = "artifacts/urban-fade/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24362"
+BASE_PATH = "/"

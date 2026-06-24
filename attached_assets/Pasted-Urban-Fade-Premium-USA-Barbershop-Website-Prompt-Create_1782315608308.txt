@@ -1,0 +1,321 @@
+Urban Fade – Premium USA Barbershop Website Prompt
+
+Create a world-class, premium, luxury, fully responsive, production-ready barbershop website called Urban Fade. The final result should look like a real high-end American barbershop business website that could realistically be sold to a client for $2,000+.
+
+The website must feel modern, premium, trustworthy, and conversion-focused. Every section should look professionally designed with outstanding UI/UX, smooth animations, modern layouts, and realistic business content.
+
+Development Requirements
+Build a complete, production-ready website.
+Mobile-first responsive design.
+Fully optimized for desktop, tablet, and mobile devices.
+Clean code structure.
+SEO-friendly architecture.
+Fast loading performance.
+Professional folder structure compatible with Vercel deployment.
+Use modern animations throughout the website.
+Add smooth scrolling effects.
+Add hover interactions.
+Add scroll-triggered animations.
+Add premium transitions.
+Add loading animations.
+Use modern glassmorphism and subtle luxury effects where appropriate.
+Ensure all images are properly optimized.
+Brand Identity
+
+Business Name:
+Urban Fade
+
+Tagline:
+"Precision Cuts. Timeless Style."
+
+Secondary Tagline:
+"Premium Grooming Experience for the Modern Gentleman."
+
+Color Scheme
+
+Primary:
+#D4AF37 (Luxury Gold)
+
+Secondary:
+#111111 (Premium Black)
+
+Accent:
+#1A1A1A
+
+Background:
+White + Dark Luxury Sections
+
+The entire color palette should feel premium, masculine, luxurious, and modern.
+
+Hero Section
+
+Create a full-screen luxury hero section with:
+
+Premium American barbershop background image
+Dark overlay
+Animated entrance effects
+Luxury typography
+
+Content:
+
+Headline:
+Precision Cuts. Timeless Style.
+
+Subheadline:
+Experience world-class grooming, luxury fades, beard styling, and modern barber services designed for gentlemen who value excellence.
+
+Buttons:
+
+Book Appointment
+Explore Services
+
+Animated Stats:
+
+10+ Years Experience
+5000+ Happy Clients
+4.9 Star Rating
+15,000+ Haircuts Completed
+About Section
+
+Business Story:
+
+Urban Fade is a premium American barbershop dedicated to exceptional grooming experiences, modern hairstyles, luxury fades, beard styling, and classic barber traditions.
+
+Include:
+
+Premium imagery
+Company history
+Animated counters
+Professional layout
+Services Section
+
+Include professional service cards:
+
+Classic Haircut
+Skin Fade
+Beard Trim
+Beard Sculpting
+Hot Towel Shave
+Hair Wash & Styling
+Kids Haircut
+Premium Grooming Package
+
+Each service card should include:
+
+Realistic image
+Description
+Duration
+Price
+Hover effects
+Modern iconography
+Team Section
+
+Create realistic American barber profiles.
+
+Barber 1:
+James Carter
+Master Barber
+12 Years Experience
+
+Barber 2:
+Michael Brooks
+Fade Specialist
+9 Years Experience
+
+Barber 3:
+Daniel Smith
+Beard Expert
+8 Years Experience
+
+Barber 4:
+Ethan Walker
+Senior Stylist
+10 Years Experience
+
+Each profile must include:
+
+Professional barber photo
+Skills
+Experience
+Certifications
+Social icons
+Hover animations
+Premium Gallery
+
+Create a visually stunning gallery featuring:
+
+Modern fades
+Skin fades
+Beard transformations
+Luxury grooming
+Shop interior
+Barber at work
+
+Features:
+
+Masonry layout
+Lightbox
+Zoom effects
+Smooth animations
+Testimonials
+
+Create realistic USA customer reviews.
+
+Include:
+
+Customer image
+Name
+Rating
+Location
+Detailed review
+
+Use a professional animated slider.
+
+Pricing Section
+
+Classic Cut — $25
+
+Skin Fade — $30
+
+Beard Trim — $18
+
+Hot Towel Shave — $20
+
+Kids Haircut — $20
+
+Premium Grooming Package — $55
+
+Display pricing using modern animated cards.
+
+Appointment Booking System
+
+Create a highly visible booking section.
+
+Every "Book Appointment" button on the website should automatically open WhatsApp.
+
+WhatsApp Number:
+
++92 3037700868
+
+Pre-filled Message:
+
+"Hello Urban Fade, I would like to book an appointment."
+
+Implement proper WhatsApp Click-to-Chat integration.
+
+Fade AI Assistant
+
+Create an AI-powered assistant called:
+
+Fade AI
+
+Position:
+
+Bottom-right corner.
+
+The Fade AI button must appear ABOVE the WhatsApp button.
+
+Fade AI should answer:
+
+Services
+Prices
+Business hours
+Location
+Barber information
+Booking information
+Contact details
+Grooming recommendations
+Frequently asked questions
+
+Create a beautiful modern AI chat interface.
+
+WhatsApp Floating Button
+
+Create a floating WhatsApp button.
+
+Phone Number:
+
++92 3037700868
+
+Requirements:
+
+Always visible
+Mobile optimized
+Smooth hover animation
+Luxury styling
+Professional positioning
+Contact Section
+
+Use realistic USA business information.
+
+Business Name:
+Urban Fade Barbershop
+
+Address:
+Urban Fade Barbershop
+845 W Randolph St
+Chicago, IL 60607
+United States
+
+Phone:
++92 3037700868
+
+Email:
+info@urbanfadebarbershop.com
+
+Business Hours:
+
+Monday - Friday:
+9:00 AM – 8:00 PM
+
+Saturday:
+9:00 AM – 6:00 PM
+
+Sunday:
+10:00 AM – 4:00 PM
+
+Include:
+
+Google Maps Embed
+Contact Form
+Name Field
+Email Field
+Phone Field
+Message Field
+Footer
+
+Include:
+
+Logo
+Quick Links
+Services
+Social Media
+Contact Information
+Newsletter Section
+
+Copyright:
+
+© 2026 Urban Fade. All Rights Reserved.
+
+Technical Requirements
+
+IMPORTANT:
+
+After fully completing the project:
+
+Push all source code to my existing GitHub repository:
+
+Repository Name:
+Urban-Fade
+
+Keep the project structure Vercel-compatible.
+Use a clean root directory structure suitable for direct Vercel deployment.
+Ensure there are no nested unnecessary folders.
+Ensure all dependencies and configuration files are properly configured.
+Verify the project can be deployed directly to Vercel without modifications.
+Optimize assets and code before final commit.
+Include a professional README.md describing the project, features, technologies used, and deployment instructions.
+
+Final Result Goal:
+
+The website should look like a premium American luxury barbershop brand and be impressive enough to showcase in a professional portfolio or present directly to a paying client.
